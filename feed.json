@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "packVersion": "1.13.66",
+  "packVersion": "1.13.67",
   "assets": [
     {
       "name": "assets_x64_0",
@@ -85,10 +85,10 @@
     },
     {
       "name": "data_x64_0",
-      "version": "1.13.66",
-      "url": "https://github.com/h1z1rotk/assets/releases/download/assets-v1.13.66/data_x64_0.payload",
-      "sha256": "2f22ce12765e0e0c304f853a60c0479da6803b212f93d81dccb6a44569eda314",
-      "size": 432731451,
+      "version": "1.13.67",
+      "url": "https://github.com/h1z1rotk/assets/releases/download/assets-v1.13.67/data_x64_0.payload",
+      "sha256": "7cea2de2b7be491950a50f3b3f816f6c51d67659c3115a281fd090fc684e3f1d",
+      "size": 432731383,
       "installPath": "Resources/Assets",
       "type": "zip"
     },

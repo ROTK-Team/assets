@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "asset-payloads",
-  "packVersion": "1.13.66",
+  "packVersion": "1.13.67",
   "files": [
     {
       "asset": "assets_x64_10",
@@ -222,8 +222,8 @@
     {
       "asset": "data_x64_0",
       "path": "Resources/Assets/data_x64_0.pack2",
-      "size": 437491848,
-      "sha256": "8b5d585dad5abf8d8452c1f001e166a2bfc2afd38001564077cc0e782e069b94"
+      "size": 437491845,
+      "sha256": "2ba66ee36d4b80814a7f43e7729a0adef7e90b6ddd9652b8b734046bb4507392"
     },
     {
       "asset": "assets_x64_0",
