@@ -1,22 +1,22 @@
 {
   "manifestVersion": 1,
-  "packVersion": "1.13.67",
+  "packVersion": "1.13.68",
   "assets": [
     {
       "name": "assets_x64_0",
-      "version": "1.13.66",
-      "url": "https://github.com/h1z1rotk/assets/releases/download/assets-v1.13.66/assets_x64_0.payload",
-      "sha256": "db811e145cb8200407acca3f704e75e37c11a20e3cc977800b517c0126d8ca57",
-      "size": 1328394734,
+      "version": "1.13.68",
+      "url": "https://github.com/h1z1rotk/assets/releases/download/assets-v1.13.68/assets_x64_0.payload",
+      "sha256": "0165f5563f2493c0120dbae92af10bbb3a9385c73408816cde495863ff94ccad",
+      "size": 1328782036,
       "installPath": "Resources/Assets",
       "type": "zip"
     },
     {
       "name": "assets_x64_1",
-      "version": "1.13.66",
-      "url": "https://github.com/h1z1rotk/assets/releases/download/assets-v1.13.66/assets_x64_1.payload",
-      "sha256": "111989da343bc6edc806e9326a7a5a35b0ad017d09c8fe24af048ab12a79756c",
-      "size": 128078418,
+      "version": "1.13.68",
+      "url": "https://github.com/h1z1rotk/assets/releases/download/assets-v1.13.68/assets_x64_1.payload",
+      "sha256": "1d3bd28f9bb68afeb3633a9a7c209f502afb8c7182b9e1d963abd398e901c930",
+      "size": 128078431,
       "installPath": "Resources/Assets",
       "type": "zip"
     },
@@ -85,19 +85,19 @@
     },
     {
       "name": "data_x64_0",
-      "version": "1.13.67",
-      "url": "https://github.com/h1z1rotk/assets/releases/download/assets-v1.13.67/data_x64_0.payload",
-      "sha256": "7cea2de2b7be491950a50f3b3f816f6c51d67659c3115a281fd090fc684e3f1d",
-      "size": 432731383,
+      "version": "1.13.68",
+      "url": "https://github.com/h1z1rotk/assets/releases/download/assets-v1.13.68/data_x64_0.payload",
+      "sha256": "1a361b1c7e4408d04dff80e743433a5250fd994b0c8e9f3b8ce6a2ddd6b3b6e5",
+      "size": 523757170,
       "installPath": "Resources/Assets",
       "type": "zip"
     },
     {
       "name": "locale_rotk",
-      "version": "1.13.66",
-      "url": "https://github.com/h1z1rotk/assets/releases/download/assets-v1.13.66/locale_rotk.payload",
-      "sha256": "abf7b79494b302b75e5b6e848dede584e71565c3b993dbcef0f690e457d7df2e",
-      "size": 5119199,
+      "version": "1.13.68",
+      "url": "https://github.com/h1z1rotk/assets/releases/download/assets-v1.13.68/locale_rotk.payload",
+      "sha256": "c4ed89712c32109b54df6e99ae8ad6400519df89b92bbf10d40cfda57d859ff1",
+      "size": 5129682,
       "installPath": "Locale",
       "type": "zip"
     },
@@ -112,10 +112,10 @@
     },
     {
       "name": "cz_death_ui",
-      "version": "1.13.66",
-      "url": "https://github.com/h1z1rotk/assets/releases/download/assets-v1.13.66/cz_death_ui.payload",
-      "sha256": "9587ca9f0c1a5564a97b5714d949d46c4ffcfc872296ed130315f62f29fcaabb",
-      "size": 42008760,
+      "version": "1.13.68",
+      "url": "https://github.com/h1z1rotk/assets/releases/download/assets-v1.13.68/cz_death_ui.payload",
+      "sha256": "d7facbcecea6e63b4cc1c30a870b74168f83176b38e1af02f06ae44346eaf387",
+      "size": 42008849,
       "installPath": "Resources/Assets",
       "type": "zip"
     },
