@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "asset-payloads",
-  "packVersion": "1.13.68",
+  "packVersion": "1.13.69",
   "files": [
     {
       "asset": "assets_x64_10",
@@ -222,14 +222,14 @@
     {
       "asset": "data_x64_0",
       "path": "Resources/Assets/data_x64_0.pack2",
-      "size": 529458537,
-      "sha256": "78a97e046e045c06e4b13b2f79dac5b0aff648871352ced728f4fe594e0d19f7"
+      "size": 529679996,
+      "sha256": "f3b8bf58af20d9b945188b493fb0e18551e15294d31d9d714bcb51377532c27e"
     },
     {
       "asset": "assets_x64_0",
       "path": "Resources/Assets/assets_x64_0.pack2",
-      "size": 2493275527,
-      "sha256": "e1edef79aa49008779ddc22f12da762ec95a209ef304e2040651371e89bda064"
+      "size": 2494797908,
+      "sha256": "9581bff201c65fa7de8e910cda5c484615da016f72ab4cf125cbad9a5a2754f7"
     },
     {
       "asset": "loginzone_x64_0",
