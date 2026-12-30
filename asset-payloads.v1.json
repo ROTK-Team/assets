@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "asset-payloads",
-  "packVersion": "1.13.67",
+  "packVersion": "1.13.68",
   "files": [
     {
       "asset": "assets_x64_10",
@@ -78,158 +78,158 @@
     {
       "asset": "assets_x64_1",
       "path": "Resources/Assets/assets_x64_1.pack2",
-      "size": 425598034,
-      "sha256": "0ee3d54d5aa116fe75a227c8a918e163e123f2c73f7e29b41cca157414e51cbe"
+      "size": 425616187,
+      "sha256": "9f54e4642af9620c61cfccffa81096eea9f887866a515a357bacd02062da183a"
     },
     {
       "asset": "cz_death_ui",
       "path": "Resources/Assets/ui_x64_3.pack2",
-      "size": 42336773,
-      "sha256": "09c8ba88904ee7b11679e9417f5bd076b3117d90c46f9385a30022a6d2705243"
+      "size": 42336789,
+      "sha256": "f0131abd147ed5835993c115b0bac0dcbda1a4c16e4aabae7821a5d5b7f2ba60"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/de_de_data.dat",
-      "size": 829272,
-      "sha256": "66b8d87a80ab59a40c85df2f7d92c701a0b5354899659e7a46281fad874ef982"
+      "size": 830576,
+      "sha256": "d3d72b267b00f1fd8860a889655ffd0b7a5568d2732f2f223b655ca8145cd8fc"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/de_de_data.dir",
-      "size": 357071,
-      "sha256": "c58310d6d49727116ee225595a34bead9c2f7eec0a5880a7c9d4620b59d337bd"
+      "size": 357995,
+      "sha256": "728602c2f33d8654ee551a889cf57ee25dee5315f0e9b87ec874535d6244da4a"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/en_us_data.dat",
-      "size": 738109,
-      "sha256": "f2df82bdc25449d3f3eaa69caad7f678f74f8b833c53b54fb7ec03e4e2a6433f"
+      "size": 739413,
+      "sha256": "d133ac79848e4d9d9eb82d36c70b47cf556110c2832b4cfddbbe0c4e746f5027"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/en_us_data.dir",
-      "size": 350066,
-      "sha256": "91dbc11a20522dd56e06106dab74a331bd93c8b7b37da3a2970df3e55dc98936"
+      "size": 350989,
+      "sha256": "ec810efbeeffc07b154f6b4157ef1f93b3c8f8bb582522c8c64f1b25822974dc"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/es_es_data.dat",
-      "size": 822955,
-      "sha256": "56fb050650fe6dcf8f488e8b6ad4ab6e85c01e27d66e8b494946b675e2e3dc6d"
+      "size": 824259,
+      "sha256": "27240d4c775f480af854e39262d77244f0b7949c7f0342908cf45ff3d8a9df11"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/es_es_data.dir",
-      "size": 356991,
-      "sha256": "9732d0ce09312af641a929e7741a3800089767a694bdcecf2c3a54e635e8ff13"
+      "size": 357916,
+      "sha256": "9d6277780f1748c47dce1217a7867268d8dae8ce1ab4f8de50880b9616573168"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/fr_fr_data.dat",
-      "size": 836465,
-      "sha256": "d6a6f37aad47e6b1de862f2f536ce7566a0cda61a286d308d6ab299754af0dc8"
+      "size": 837769,
+      "sha256": "1fc31ee6dfa1a38b942c27ad20570442503713a279a11b1fe9bcfe5d792eef15"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/fr_fr_data.dir",
-      "size": 357048,
-      "sha256": "afb926596f11f0e16c1aaf33a77fa83abbbcc36acce2cb50ecf5f54a31554590"
+      "size": 357973,
+      "sha256": "03374cbc57cd7ac1979ca09b2ee37fc99209214e1a0ea4b5c6a26342dddc7a28"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/ja_jp_data.dat",
-      "size": 943550,
-      "sha256": "4935986680fae1419b25525232995dadcb98820d06ca8f72b3382ca2b31df9e5"
+      "size": 944854,
+      "sha256": "d108da9952b5db7fdad640f50fd2dd556e7c22dfc60048fe3b792de20d7146a0"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/ja_jp_data.dir",
-      "size": 357561,
-      "sha256": "a0476168554a13d512ae576f1dc6263d17c40f3bdec75c5076aa125aeda04753"
+      "size": 358486,
+      "sha256": "2738616f93de268a112d6517bde30f9340c1990f57d15338dedc69ae3c2c1c83"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/ko_kr_data.dat",
-      "size": 837930,
-      "sha256": "55fe6511b450a6adba1bbc577f48baa28b68f40ffdb6b328e28e659dd92175c8"
+      "size": 839234,
+      "sha256": "739adea93888cb17504c436196e2af00d8a7db505eb47d240a0878f1508b54d9"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/ko_kr_data.dir",
-      "size": 357152,
-      "sha256": "721c537d5912017e74d06e712fe68452dcb9a1f10975393158f5a8bf0e530d7f"
+      "size": 358075,
+      "sha256": "5fd366cdf5e5665883ff3b7109d88e3390811c58d3f34689f927513b1d3191a1"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/pt_br_data.dat",
-      "size": 807675,
-      "sha256": "66d4e2d1610797fdb832aebaa6c5e8f9d70c0f632a8e10f410b64e81d1860cb6"
+      "size": 808979,
+      "sha256": "0f4ca008fa6b7613d7d811cefdd1c9b2c634e8a29f6a2cc37e7ac269f499e25a"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/pt_br_data.dir",
-      "size": 356842,
-      "sha256": "86afaed8d3e9e1f38465bfd79e156342656a80e427b0d5ab9c34223365d1a6a4"
+      "size": 357766,
+      "sha256": "2bffc5136f509f0ba68729f5fa93f2e7e56ddd9f90e5c97bd0e882f171d9456a"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/ru_ru_data.dat",
-      "size": 1168225,
-      "sha256": "7df4c7f2562752e69670a71ab389fc75239ace808f591ac8f76c629172a58916"
+      "size": 1169529,
+      "sha256": "87b0c8f3b7975a4cddc1225d24fd5c354296c24bbe8c782e8cc19828d1c9c631"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/ru_ru_data.dir",
-      "size": 360723,
-      "sha256": "a97bdf999ae95b4403a9f8e5949219b06b220ce36170cb89f22b8c12676ebf99"
+      "size": 361661,
+      "sha256": "9d62576db6f8875fc9c6d50b91834cdcdb8b3db7cd558e811d826eef35e8cfa9"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/th_th_data.dat",
-      "size": 1364322,
-      "sha256": "cb942d9ba1c8b81d68b29676aa3a663f17e1326acdce41dd1c84c43c04bda925"
+      "size": 1365626,
+      "sha256": "0e027af5094620650d92ea37d0e643ed347ab8eb8cdb33b2b7ed9b7d0add8d12"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/th_th_data.dir",
-      "size": 363383,
-      "sha256": "623a5a8cda21a0e45940431f91c817bda60dd9ade0a1f60bcf2f432c55164700"
+      "size": 364321,
+      "sha256": "975552cdcdd3e0152f9002464644ae44a4356721b0249c918edc73a3e86558f9"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/tr_tr_data.dat",
-      "size": 821409,
-      "sha256": "76d637de70258d9395a94afd647b1651d94d9710129081584aec9d2ff88fccb5"
+      "size": 822713,
+      "sha256": "9f7fee5bdebb334e760be18c66c68b7469527425fd0f612952cdfca90e13d58c"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/tr_tr_data.dir",
-      "size": 356931,
-      "sha256": "6dbf6eb75e49e8709684a1259063d49a73be06e3189fa224631ead5b8e2e6949"
+      "size": 357854,
+      "sha256": "7ca4f133b232e9fe1cc6da82f04ac995fd24e2151558722a53d7901ce60a99dc"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/zh_cn_data.dat",
-      "size": 736444,
-      "sha256": "05b1a808ef9f399410dd000ec3165d9af4c3107b2022bb4c927928e7bd48922a"
+      "size": 737748,
+      "sha256": "ddfcd1723ce31b9f45820698a327c94dbadbb9f6667c0ab8f9e6b44195924231"
     },
     {
       "asset": "locale_rotk",
       "path": "Locale/zh_cn_data.dir",
-      "size": 356455,
-      "sha256": "18abe854547d271b178a04af75e4d7295d6f4ab8961c9a9578d9e0f7cf770f0e"
+      "size": 357380,
+      "sha256": "60a70dff9a34998f85250a81bb65e0ea06a370303c086bc7dfa62ee29ac4f01d"
     },
     {
       "asset": "data_x64_0",
       "path": "Resources/Assets/data_x64_0.pack2",
-      "size": 437491845,
-      "sha256": "2ba66ee36d4b80814a7f43e7729a0adef7e90b6ddd9652b8b734046bb4507392"
+      "size": 529458537,
+      "sha256": "78a97e046e045c06e4b13b2f79dac5b0aff648871352ced728f4fe594e0d19f7"
     },
     {
       "asset": "assets_x64_0",
       "path": "Resources/Assets/assets_x64_0.pack2",
-      "size": 2492431060,
-      "sha256": "14a24b416a02721df1dc9fd4b44867b245d870d5fd060f8592457aaf9ddbbf21"
+      "size": 2493275527,
+      "sha256": "e1edef79aa49008779ddc22f12da762ec95a209ef304e2040651371e89bda064"
     },
     {
       "asset": "loginzone_x64_0",
